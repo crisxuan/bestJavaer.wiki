@@ -1,0 +1,1 @@
+[关于 Java 泛型和擦除看着一篇就够了。](http://softlab.sdut.edu.cn/blog/subaochen/2017/01/generics-type-erasure/)
