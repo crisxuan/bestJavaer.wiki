@@ -1,10 +1,10 @@
 * [Java 有哪些特点](https://github.com/crisxuan/bestJavaer/wiki/Java%E6%9C%89%E5%93%AA%E4%BA%9B%E7%89%B9%E6%80%A7)
 * [描述一下值传递和引用传递的区别](https://github.com/crisxuan/bestJavaer/wiki/%E6%8F%8F%E8%BF%B0%E4%B8%80%E4%B8%8B%E5%80%BC%E4%BC%A0%E9%80%92%E5%92%8C%E5%BC%95%E7%94%A8%E4%BC%A0%E9%80%92%E7%9A%84%E5%8C%BA%E5%88%AB)
-* == 和 equals 区别是什么
-* String 中的 equals 是如何重写的
-* 为什么重写 equals 方法必须重写 hashcode 方法
-* String s1 = new String("abc") 在内存中创建了几个对象
-* String 为什么是不可变的、jdk 源码中的 String 如何定义的、为什么这么设计。
+* [== 和 equals 区别是什么](https://github.com/crisxuan/bestJavaer/wiki/==-%E5%92%8C-equals-%E5%8C%BA%E5%88%AB%E6%98%AF%E4%BB%80%E4%B9%88)
+* [String 中的 equals 是如何重写的](https://github.com/crisxuan/bestJavaer/wiki/String-%E4%B8%AD%E7%9A%84-equals-%E6%98%AF%E5%A6%82%E4%BD%95%E9%87%8D%E5%86%99%E7%9A%84)
+* [为什么重写 equals 方法必须重写 hashcode 方法](https://github.com/crisxuan/bestJavaer/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E9%87%8D%E5%86%99-equals-%E6%96%B9%E6%B3%95%E5%BF%85%E9%A1%BB%E9%87%8D%E5%86%99-hashcode-%E6%96%B9%E6%B3%95)
+* [String s1 = new String("abc") 在内存中创建了几个对象](https://github.com/crisxuan/bestJavaer/wiki/String-s1-=-new-String(%22abc%22)-%E5%9C%A8%E5%86%85%E5%AD%98%E4%B8%AD%E5%88%9B%E5%BB%BA%E4%BA%86%E5%87%A0%E4%B8%AA%E5%AF%B9%E8%B1%A1)
+* [String 为什么是不可变的、jdk 源码中的 String 如何定义的、为什么这么设计。](https://github.com/crisxuan/bestJavaer/wiki/String-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%8D%E5%8F%AF%E5%8F%98%E7%9A%84%E3%80%81jdk-%E6%BA%90%E7%A0%81%E4%B8%AD%E7%9A%84-String-%E5%A6%82%E4%BD%95%E5%AE%9A%E4%B9%89%E7%9A%84%E3%80%81%E4%B8%BA%E4%BB%80%E4%B9%88%E8%BF%99%E4%B9%88%E8%AE%BE%E8%AE%A1%E3%80%82)
 * static 关键字是干什么用的？谈谈你的理解
 * final 关键字是干什么用的？谈谈你的理解
 * 抽象类和接口的区别是什么
