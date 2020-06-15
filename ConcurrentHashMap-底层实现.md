@@ -1,0 +1,1 @@
+ConcurrentHashMap 是线程安全的 Map，它也是高并发场景下的首选数据结构，ConcurrentHashMap 底层是使用`分段锁`来实现的。
