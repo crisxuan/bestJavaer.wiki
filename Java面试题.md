@@ -1,5 +1,4 @@
-* Java 有哪些特点
-* Java 的特性
+* [Java 有哪些特点](https://github.com/crisxuan/bestJavaer/wiki/Java%E6%9C%89%E5%93%AA%E4%BA%9B%E7%89%B9%E6%80%A7)
 * 描述一下值传递和引用传递的区别
 * == 和 equals 区别是什么
 * String 中的 equals 是如何重写的
