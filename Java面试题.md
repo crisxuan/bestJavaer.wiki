@@ -9,7 +9,7 @@
 * [final 关键字是干什么用的？谈谈你的理解](https://github.com/crisxuan/bestJavaer/wiki/final-%E5%85%B3%E9%94%AE%E5%AD%97%E6%98%AF%E5%B9%B2%E4%BB%80%E4%B9%88%E7%94%A8%E7%9A%84%EF%BC%9F%E8%B0%88%E8%B0%88%E4%BD%A0%E7%9A%84%E7%90%86%E8%A7%A3)
 * 抽象类和接口的区别是什么
 * 重写和重载的区别
-* byte的取值范围是多少，怎么计算出来的
+* [byte的取值范围是多少，怎么计算出来的](https://github.com/crisxuan/bestJavaer/wiki/byte%E7%9A%84%E5%8F%96%E5%80%BC%E8%8C%83%E5%9B%B4%E6%98%AF%E5%A4%9A%E5%B0%91%EF%BC%8C%E6%80%8E%E4%B9%88%E8%AE%A1%E7%AE%97%E5%87%BA%E6%9D%A5%E7%9A%84)
 * HashMap 和 HashTable 的区别
 * [HashMap 和 HashSet 的区别](https://github.com/crisxuan/bestJavaer/wiki/HashMap-%E5%92%8C-HashSet-%E7%9A%84%E5%8C%BA%E5%88%AB)
 * HashMap 的底层结构
@@ -17,21 +17,21 @@
 * [HashMap 多线程操作导致死循环问题](https://github.com/crisxuan/bestJavaer/wiki/HashMap-%E5%A4%9A%E7%BA%BF%E7%A8%8B%E6%93%8D%E4%BD%9C%E5%AF%BC%E8%87%B4%E6%AD%BB%E5%BE%AA%E7%8E%AF%E9%97%AE%E9%A2%98)
 * HashMap 线程安全的实现有哪些
 * 讲一下 HashMap put 的过程
-* ConcurrentHashMap 底层实现
+* [ConcurrentHashMap 底层实现](https://github.com/crisxuan/bestJavaer/wiki/ConcurrentHashMap-%E5%BA%95%E5%B1%82%E5%AE%9E%E7%8E%B0)
 * Integer 缓存池
 * UTF-8 和 Unicode 的关系
 * 项目为 UTF-8 环境，char c = '中'，是否合法
-* Arrays.asList 获得的 List 应该注意什么
-* Collection 和 Collections 的区别
+* [Arrays.asList 获得的 List 应该注意什么](https://github.com/crisxuan/bestJavaer/wiki/Arrays.asList-%E8%8E%B7%E5%BE%97%E7%9A%84-List-%E5%BA%94%E8%AF%A5%E6%B3%A8%E6%84%8F%E4%BB%80%E4%B9%88)
+* [Collection 和 Collections 的区别](https://github.com/crisxuan/bestJavaer/wiki/Collection-%E5%92%8C-Collections-%E7%9A%84%E5%8C%BA%E5%88%AB)
 * 你知道 fail-fast 和 fail-safe 吗
 * ArrayList、LinkedList 和 Vector 的区别
-* Exception 和 Error 有什么区别
+* [Exception 和 Error 有什么区别](https://github.com/crisxuan/bestJavaer/wiki/Exception-%E5%92%8C-Error-%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB)
 * String、StringBuilder 和 StringBuffer 有什么区别
 * 动态代理是基于什么原理
 * int 和 Integer 的区别
 * Java 提供了哪些 I/O 方式
 * 谈谈你知道的设计模式
-* Comparator 和 Comparable 有什么不同
+* [Comparator 和 Comparable](https://github.com/crisxuan/bestJavaer/wiki/Comparator-%E5%92%8C-Comparable-%E6%9C%89%E4%BB%80%E4%B9%88%E4%B8%8D%E5%90%8C)
 * Object 类中一般都有哪些方法
 * Java 泛型和类型擦除
 * 反射的基本原理，反射创建类实例的三种方式是什么
