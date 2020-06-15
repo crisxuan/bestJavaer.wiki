@@ -1,0 +1,3 @@
+`fail-fast` 是 Java 中的一种`快速失败`机制，java.util 包下所有的集合都是快速失败的，快速失败会抛出 `ConcurrentModificationException` 异常，fail-fast 你可以把它理解为一种快速检测机制，它只能用来检测错误，不会对错误进行恢复，fail-fast 不一定只在`多线程`环境下存在，ArrayList 也会抛出这个异常，主要原因是由于 **modCount 不等于 expectedModCount**。
+
+`fail-safe` 是 Java 中的一种 `安全失败` 机制，它表示的是在遍历时不是直接在原集合上进行访问，而是先复制原有集合内容，在拷贝的集合上进行遍历。 由于迭代时是对原集合的拷贝进行遍历，所以在遍历过程中对原集合所作的修改并不能被迭代器检测到，所以不会触发 ConcurrentModificationException。`java.util.concurrent` 包下的容器都是安全失败的，可以在多线程条件下使用，并发修改。
