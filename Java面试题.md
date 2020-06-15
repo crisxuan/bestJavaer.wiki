@@ -1,5 +1,5 @@
 * [Java 有哪些特点](https://github.com/crisxuan/bestJavaer/wiki/Java%E6%9C%89%E5%93%AA%E4%BA%9B%E7%89%B9%E6%80%A7)
-* 描述一下值传递和引用传递的区别
+* [描述一下值传递和引用传递的区别](https://github.com/crisxuan/bestJavaer/wiki/%E6%8F%8F%E8%BF%B0%E4%B8%80%E4%B8%8B%E5%80%BC%E4%BC%A0%E9%80%92%E5%92%8C%E5%BC%95%E7%94%A8%E4%BC%A0%E9%80%92%E7%9A%84%E5%8C%BA%E5%88%AB)
 * == 和 equals 区别是什么
 * String 中的 equals 是如何重写的
 * 为什么重写 equals 方法必须重写 hashcode 方法
