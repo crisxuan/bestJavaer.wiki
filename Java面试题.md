@@ -6,7 +6,7 @@
 * [String s1 = new String("abc") 在内存中创建了几个对象](https://github.com/crisxuan/bestJavaer/wiki/String-s1-=-new-String(%22abc%22)-%E5%9C%A8%E5%86%85%E5%AD%98%E4%B8%AD%E5%88%9B%E5%BB%BA%E4%BA%86%E5%87%A0%E4%B8%AA%E5%AF%B9%E8%B1%A1)
 * [String 为什么是不可变的、jdk 源码中的 String 如何定义的、为什么这么设计。](https://github.com/crisxuan/bestJavaer/wiki/String-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%8D%E5%8F%AF%E5%8F%98%E7%9A%84%E3%80%81jdk-%E6%BA%90%E7%A0%81%E4%B8%AD%E7%9A%84-String-%E5%A6%82%E4%BD%95%E5%AE%9A%E4%B9%89%E7%9A%84%E3%80%81%E4%B8%BA%E4%BB%80%E4%B9%88%E8%BF%99%E4%B9%88%E8%AE%BE%E8%AE%A1%E3%80%82)
 * [static 关键字是干什么用的？谈谈你的理解](https://github.com/crisxuan/bestJavaer/wiki/static-%E5%85%B3%E9%94%AE%E5%AD%97%E6%98%AF%E5%B9%B2%E4%BB%80%E4%B9%88%E7%94%A8%E7%9A%84%EF%BC%9F%E8%B0%88%E8%B0%88%E4%BD%A0%E7%9A%84%E7%90%86%E8%A7%A3)
-* final 关键字是干什么用的？谈谈你的理解
+* [final 关键字是干什么用的？谈谈你的理解](https://github.com/crisxuan/bestJavaer/wiki/final-%E5%85%B3%E9%94%AE%E5%AD%97%E6%98%AF%E5%B9%B2%E4%BB%80%E4%B9%88%E7%94%A8%E7%9A%84%EF%BC%9F%E8%B0%88%E8%B0%88%E4%BD%A0%E7%9A%84%E7%90%86%E8%A7%A3)
 * 抽象类和接口的区别是什么
 * 重写和重载的区别
 * byte的取值范围是多少，怎么计算出来的
