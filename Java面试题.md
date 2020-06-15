@@ -11,10 +11,10 @@
 * 重写和重载的区别
 * byte的取值范围是多少，怎么计算出来的
 * HashMap 和 HashTable 的区别
-* HashMap 和 HashSet 的区别
+* [HashMap 和 HashSet 的区别](https://github.com/crisxuan/bestJavaer/wiki/HashMap-%E5%92%8C-HashSet-%E7%9A%84%E5%8C%BA%E5%88%AB)
 * HashMap 的底层结构
 * HashMap 的长度为什么是 2 的幂次方
-* HashMap 多线程操作导致死循环问题
+* [HashMap 多线程操作导致死循环问题](https://github.com/crisxuan/bestJavaer/wiki/HashMap-%E5%A4%9A%E7%BA%BF%E7%A8%8B%E6%93%8D%E4%BD%9C%E5%AF%BC%E8%87%B4%E6%AD%BB%E5%BE%AA%E7%8E%AF%E9%97%AE%E9%A2%98)
 * HashMap 线程安全的实现有哪些
 * 讲一下 HashMap put 的过程
 * ConcurrentHashMap 底层实现
@@ -36,7 +36,7 @@
 * Java 泛型和类型擦除
 * 反射的基本原理，反射创建类实例的三种方式是什么
 * 强引用、若引用、虚引用和幻象引用的区别
-* final、finally 和 finalize() 的区别
+* [final、finally 和 finalize() 的区别](https://github.com/crisxuan/bestJavaer/wiki/final%E3%80%81finally-%E5%92%8C-finalize()-%E7%9A%84%E5%8C%BA%E5%88%AB)
 * 内部类有哪些分类，分别解释一下
 * 说出几种常用的异常
 * 静态绑定和动态绑定的区别
