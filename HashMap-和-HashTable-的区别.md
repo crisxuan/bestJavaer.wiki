@@ -1,4 +1,5 @@
-相同点**
+
+**相同点**
 
 HashMap 和 HashTable 都是基于哈希表实现的，其内部每个元素都是 `key-value` 键值对，HashMap 和 HashTable 都实现了 Map、Cloneable、Serializable 接口。
 
