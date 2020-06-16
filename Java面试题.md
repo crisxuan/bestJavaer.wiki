@@ -34,9 +34,9 @@
 * [Comparator 和 Comparable](https://github.com/crisxuan/bestJavaer/wiki/Comparator-%E5%92%8C-Comparable-%E6%9C%89%E4%BB%80%E4%B9%88%E4%B8%8D%E5%90%8C)
 * [Object 类中一般都有哪些方法](https://github.com/crisxuan/bestJavaer/wiki/Object-%E7%B1%BB%E4%B8%AD%E4%B8%80%E8%88%AC%E9%83%BD%E6%9C%89%E5%93%AA%E4%BA%9B%E6%96%B9%E6%B3%95https://github.com/crisxuan/bestJavaer/wiki/Object-%E7%B1%BB%E4%B8%AD%E4%B8%80%E8%88%AC%E9%83%BD%E6%9C%89%E5%93%AA%E4%BA%9B%E6%96%B9%E6%B3%95)
 * [Java 泛型和类型擦除](https://github.com/crisxuan/bestJavaer/wiki/Java-%E6%B3%9B%E5%9E%8B%E5%92%8C%E7%B1%BB%E5%9E%8B%E6%93%A6%E9%99%A4)
-* 反射的基本原理，反射创建类实例的三种方式是什么
-* 强引用、若引用、虚引用和幻象引用的区别
+* [反射的基本原理，反射创建类实例的三种方式是什么](https://github.com/crisxuan/bestJavaer/wiki/%E5%8F%8D%E5%B0%84%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%86%EF%BC%8C%E5%8F%8D%E5%B0%84%E5%88%9B%E5%BB%BA%E7%B1%BB%E5%AE%9E%E4%BE%8B%E7%9A%84%E4%B8%89%E7%A7%8D%E6%96%B9%E5%BC%8F%E6%98%AF%E4%BB%80%E4%B9%88)
+* [强引用、若引用、虚引用和幻象引用的区别](https://github.com/crisxuan/bestJavaer/wiki/%E5%BC%BA%E5%BC%95%E7%94%A8%E3%80%81%E8%8B%A5%E5%BC%95%E7%94%A8%E3%80%81%E8%99%9A%E5%BC%95%E7%94%A8%E5%92%8C%E5%B9%BB%E8%B1%A1%E5%BC%95%E7%94%A8%E7%9A%84%E5%8C%BA%E5%88%AB)
 * [final、finally 和 finalize() 的区别](https://github.com/crisxuan/bestJavaer/wiki/final%E3%80%81finally-%E5%92%8C-finalize()-%E7%9A%84%E5%8C%BA%E5%88%AB)
-* 内部类有哪些分类，分别解释一下
-* 说出几种常用的异常
-* 静态绑定和动态绑定的区别
+* [内部类有哪些分类，分别解释一下](https://github.com/crisxuan/bestJavaer/wiki/%E5%86%85%E9%83%A8%E7%B1%BB%E6%9C%89%E5%93%AA%E4%BA%9B%E5%88%86%E7%B1%BB%EF%BC%8C%E5%88%86%E5%88%AB%E8%A7%A3%E9%87%8A%E4%B8%80%E4%B8%8B)
+* [说出几种常用的异常](https://github.com/crisxuan/bestJavaer/wiki/%E8%AF%B4%E5%87%BA%E5%87%A0%E7%A7%8D%E5%B8%B8%E7%94%A8%E7%9A%84%E5%BC%82%E5%B8%B8)
+* [静态绑定和动态绑定的区别](https://github.com/crisxuan/bestJavaer/wiki/%E9%9D%99%E6%80%81%E7%BB%91%E5%AE%9A%E5%92%8C%E5%8A%A8%E6%80%81%E7%BB%91%E5%AE%9A%E7%9A%84%E5%8C%BA%E5%88%AB)
