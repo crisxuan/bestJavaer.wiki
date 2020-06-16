@@ -20,20 +20,20 @@
 * [ConcurrentHashMap 底层实现](https://github.com/crisxuan/bestJavaer/wiki/ConcurrentHashMap-%E5%BA%95%E5%B1%82%E5%AE%9E%E7%8E%B0)
 * [Integer 缓存池](https://github.com/crisxuan/bestJavaer/wiki/Integer-%E7%BC%93%E5%AD%98%E6%B1%A0)
 * [UTF-8 和 Unicode 的关系](https://github.com/crisxuan/bestJavaer/wiki/UTF-8-%E5%92%8C-Unicode-%E7%9A%84%E5%85%B3%E7%B3%BB)
-* 项目为 UTF-8 环境，char c = '中'，是否合法
+* [项目为 UTF 8 环境，char c = '中'，是否合法](https://github.com/crisxuan/bestJavaer/wiki/%E9%A1%B9%E7%9B%AE%E4%B8%BA-UTF-8-%E7%8E%AF%E5%A2%83%EF%BC%8Cchar-c-=-'%E4%B8%AD'%EF%BC%8C%E6%98%AF%E5%90%A6%E5%90%88%E6%B3%95)
 * [Arrays.asList 获得的 List 应该注意什么](https://github.com/crisxuan/bestJavaer/wiki/Arrays.asList-%E8%8E%B7%E5%BE%97%E7%9A%84-List-%E5%BA%94%E8%AF%A5%E6%B3%A8%E6%84%8F%E4%BB%80%E4%B9%88)
 * [Collection 和 Collections 的区别](https://github.com/crisxuan/bestJavaer/wiki/Collection-%E5%92%8C-Collections-%E7%9A%84%E5%8C%BA%E5%88%AB)
-* 你知道 fail-fast 和 fail-safe 吗
-* ArrayList、LinkedList 和 Vector 的区别
+* [你知道 fail-fast 和 fail-safe 吗](https://github.com/crisxuan/bestJavaer/wiki/%E4%BD%A0%E7%9F%A5%E9%81%93-fail-fast-%E5%92%8C-fail-safe-%E5%90%97)
+* [ArrayList、LinkedList 和 Vector 的区别](https://github.com/crisxuan/bestJavaer/wiki/ArrayList%E3%80%81LinkedList-%E5%92%8C-Vector-%E7%9A%84%E5%8C%BA%E5%88%AB)
 * [Exception 和 Error 有什么区别](https://github.com/crisxuan/bestJavaer/wiki/Exception-%E5%92%8C-Error-%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB)
-* String、StringBuilder 和 StringBuffer 有什么区别
-* 动态代理是基于什么原理
-* int 和 Integer 的区别
-* Java 提供了哪些 I/O 方式
-* 谈谈你知道的设计模式
+* [String、StringBuilder 和 StringBuffer 有什么区别](https://github.com/crisxuan/bestJavaer/wiki/String%E3%80%81StringBuilder-%E5%92%8C-StringBuffer-%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB)
+* [动态代理是基于什么原理](https://github.com/crisxuan/bestJavaer/wiki/%E5%8A%A8%E6%80%81%E4%BB%A3%E7%90%86%E6%98%AF%E5%9F%BA%E4%BA%8E%E4%BB%80%E4%B9%88%E5%8E%9F%E7%90%86)
+* [int 和 Integer 的区别](https://github.com/crisxuan/bestJavaer/wiki/int-%E5%92%8C-Integer-%E7%9A%84%E5%8C%BA%E5%88%AB)
+* [Java 提供了哪些 I/O 方式](https://github.com/crisxuan/bestJavaer/wiki/Java-%E6%8F%90%E4%BE%9B%E4%BA%86%E5%93%AA%E4%BA%9B-I-O-%E6%96%B9%E5%BC%8F)
+* [谈谈你知道的设计模式](https://github.com/crisxuan/bestJavaer/wiki/%E8%B0%88%E8%B0%88%E4%BD%A0%E7%9F%A5%E9%81%93%E7%9A%84%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F)
 * [Comparator 和 Comparable](https://github.com/crisxuan/bestJavaer/wiki/Comparator-%E5%92%8C-Comparable-%E6%9C%89%E4%BB%80%E4%B9%88%E4%B8%8D%E5%90%8C)
-* Object 类中一般都有哪些方法
-* Java 泛型和类型擦除
+* [Object 类中一般都有哪些方法](https://github.com/crisxuan/bestJavaer/wiki/Object-%E7%B1%BB%E4%B8%AD%E4%B8%80%E8%88%AC%E9%83%BD%E6%9C%89%E5%93%AA%E4%BA%9B%E6%96%B9%E6%B3%95https://github.com/crisxuan/bestJavaer/wiki/Object-%E7%B1%BB%E4%B8%AD%E4%B8%80%E8%88%AC%E9%83%BD%E6%9C%89%E5%93%AA%E4%BA%9B%E6%96%B9%E6%B3%95)
+* [Java 泛型和类型擦除](https://github.com/crisxuan/bestJavaer/wiki/Java-%E6%B3%9B%E5%9E%8B%E5%92%8C%E7%B1%BB%E5%9E%8B%E6%93%A6%E9%99%A4)
 * 反射的基本原理，反射创建类实例的三种方式是什么
 * 强引用、若引用、虚引用和幻象引用的区别
 * [final、finally 和 finalize() 的区别](https://github.com/crisxuan/bestJavaer/wiki/final%E3%80%81finally-%E5%92%8C-finalize()-%E7%9A%84%E5%8C%BA%E5%88%AB)
