@@ -1,1 +1,1 @@
-* MySQL 面试题集合
+* [MySQL 面试题集合](https://github.com/crisxuan/bestJavaer/wiki/MySQL-%E9%9D%A2%E8%AF%95%E9%A2%98%E9%9B%86%E5%90%88)
