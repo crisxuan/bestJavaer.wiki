@@ -1,10 +1,10 @@
-* 非关系型数据库和关系型数据库区别，优势比较
-* MySQL 事务四大特性
-* MySQL 常见存储引擎的区别
-* MySQL 基础架构是怎样的
-* SQL 的执行顺序
-* 什么是临时表，何时删除临时表
-* MySQL 常见索引类型
-* varchar 和 char 的区别和使用场景
-* 什么是 内连接、外连接、交叉连接、笛卡尔积
-* 谈谈 SQL 优化的经验
+* [非关系型数据库和关系型数据库区别，优势比较](https://github.com/crisxuan/bestJavaer/wiki/%E9%9D%9E%E5%85%B3%E7%B3%BB%E5%9E%8B%E6%95%B0%E6%8D%AE%E5%BA%93%E5%92%8C%E5%85%B3%E7%B3%BB%E5%9E%8B%E6%95%B0%E6%8D%AE%E5%BA%93%E5%8C%BA%E5%88%AB%EF%BC%8C%E4%BC%98%E5%8A%BF%E6%AF%94%E8%BE%83)
+* [MySQL 事务四大特性](https://github.com/crisxuan/bestJavaer/wiki/MySQL-%E4%BA%8B%E5%8A%A1%E5%9B%9B%E5%A4%A7%E7%89%B9%E6%80%A7)
+* [MySQL 常见存储引擎的区别](https://github.com/crisxuan/bestJavaer/wiki/MySQL-%E5%B8%B8%E8%A7%81%E5%AD%98%E5%82%A8%E5%BC%95%E6%93%8E%E7%9A%84%E5%8C%BA%E5%88%AB)
+* [MySQL 基础架构是怎样的](https://github.com/crisxuan/bestJavaer/wiki/MySQL-%E5%9F%BA%E7%A1%80%E6%9E%B6%E6%9E%84)
+* [SQL 的执行顺序](https://github.com/crisxuan/bestJavaer/wiki/SQL-%E7%9A%84%E6%89%A7%E8%A1%8C%E9%A1%BA%E5%BA%8F)
+* [什么是临时表，何时删除临时表](https://github.com/crisxuan/bestJavaer/wiki/%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%B4%E6%97%B6%E8%A1%A8%EF%BC%8C%E4%BD%95%E6%97%B6%E5%88%A0%E9%99%A4%E4%B8%B4%E6%97%B6%E8%A1%A8)
+* [MySQL 常见索引类型](https://github.com/crisxuan/bestJavaer/wiki/MySQL-%E5%B8%B8%E8%A7%81%E7%B4%A2%E5%BC%95%E7%B1%BB%E5%9E%8B)
+* [varchar 和 char 的区别和使用场景](https://github.com/crisxuan/bestJavaer/wiki/varchar-%E5%92%8C-char-%E7%9A%84%E5%8C%BA%E5%88%AB%E5%92%8C%E4%BD%BF%E7%94%A8%E5%9C%BA%E6%99%AF)
+* [什么是 内连接、外连接、交叉连接、笛卡尔积](https://github.com/crisxuan/bestJavaer/wiki/%E4%BB%80%E4%B9%88%E6%98%AF-%E5%86%85%E8%BF%9E%E6%8E%A5%E3%80%81%E5%A4%96%E8%BF%9E%E6%8E%A5%E3%80%81%E4%BA%A4%E5%8F%89%E8%BF%9E%E6%8E%A5%E3%80%81%E7%AC%9B%E5%8D%A1%E5%B0%94%E7%A7%AF)
+* [谈谈 SQL 优化的经验](https://github.com/crisxuan/bestJavaer/wiki/%E8%B0%88%E8%B0%88-SQL-%E4%BC%98%E5%8C%96%E7%9A%84%E7%BB%8F%E9%AA%8C)
