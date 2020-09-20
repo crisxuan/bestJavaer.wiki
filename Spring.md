@@ -1,1 +1,1 @@
-* 说一说 Spring 事务的传播特性
+* [说一说 Spring 事务的传播特性](https://github.com/crisxuan/bestJavaer/wiki/%E8%AF%B4%E4%B8%80%E8%AF%B4-Spring-%E4%BA%8B%E5%8A%A1%E7%9A%84%E4%BC%A0%E6%92%AD%E7%89%B9%E6%80%A7)
