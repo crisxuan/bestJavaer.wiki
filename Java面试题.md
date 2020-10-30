@@ -49,4 +49,4 @@
 * [ThreadPoolExecutor 的构造方法都有哪些参数，分别代表什么意思？](https://github.com/crisxuan/bestJavaer/wiki/ThreadPoolExecutor-%E7%9A%84%E6%9E%84%E9%80%A0%E6%96%B9%E6%B3%95%E9%83%BD%E6%9C%89%E5%93%AA%E4%BA%9B%E5%8F%82%E6%95%B0%EF%BC%8C%E5%88%86%E5%88%AB%E4%BB%A3%E8%A1%A8%E4%BB%80%E4%B9%88%E6%84%8F%E6%80%9D%EF%BC%9F)
 * [Threadlocal 是否存在内存泄漏问题？](https://github.com/crisxuan/bestJavaer/wiki/Threadlocal-%E6%98%AF%E5%90%A6%E5%AD%98%E5%9C%A8%E5%86%85%E5%AD%98%E6%B3%84%E6%BC%8F%E9%97%AE%E9%A2%98%EF%BC%9F)
 * [聊一聊 线上 oom 的排查方案？](https://github.com/crisxuan/bestJavaer/wiki/%E8%81%8A%E4%B8%80%E8%81%8A-%E7%BA%BF%E4%B8%8A-oom-%E7%9A%84%E6%8E%92%E6%9F%A5%E6%96%B9%E6%A1%88%EF%BC%9F)
-
+* [简单说说你了解的类加载器，可以打破双亲委派么，怎么打破？](https://github.com/crisxuan/bestJavaer/wiki/%E7%AE%80%E5%8D%95%E8%AF%B4%E8%AF%B4%E4%BD%A0%E4%BA%86%E8%A7%A3%E7%9A%84%E7%B1%BB%E5%8A%A0%E8%BD%BD%E5%99%A8%EF%BC%8C%E5%8F%AF%E4%BB%A5%E6%89%93%E7%A0%B4%E5%8F%8C%E4%BA%B2%E5%A7%94%E6%B4%BE%E4%B9%88%EF%BC%8C%E6%80%8E%E4%B9%88%E6%89%93%E7%A0%B4%EF%BC%9F)
