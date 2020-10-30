@@ -11,3 +11,6 @@
 * [MySQL 解释下 explain 显示的每个字断](https://github.com/crisxuan/bestJavaer/wiki/MySQL-%E8%A7%A3%E9%87%8A%E4%B8%8B-explain-%E6%98%BE%E7%A4%BA%E7%9A%84%E6%AF%8F%E4%B8%AA%E5%AD%97%E6%96%AD)
 * [索引的本质是什么？](https://github.com/crisxuan/bestJavaer/wiki/%E7%B4%A2%E5%BC%95%E7%9A%84%E6%9C%AC%E8%B4%A8%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F)
 * [请举出可能形成数据库死锁的原因、如何能避免死锁。](https://github.com/crisxuan/bestJavaer/wiki/%E8%AF%B7%E4%B8%BE%E5%87%BA%E5%8F%AF%E8%83%BD%E5%BD%A2%E6%88%90%E6%95%B0%E6%8D%AE%E5%BA%93%E6%AD%BB%E9%94%81%E7%9A%84%E5%8E%9F%E5%9B%A0%E3%80%81%E5%A6%82%E4%BD%95%E8%83%BD%E9%81%BF%E5%85%8D%E6%AD%BB%E9%94%81%E3%80%82)
+* [MySQL 的自增 ID 用完了怎么办？](https://github.com/crisxuan/bestJavaer/wiki/MySQL-%E7%9A%84%E8%87%AA%E5%A2%9E-ID-%E7%94%A8%E5%AE%8C%E4%BA%86%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+* [count(1) 和 count(*) 的区别是怎样的？](https://github.com/crisxuan/bestJavaer/wiki/count(1)-%E5%92%8C-count(*)-%E7%9A%84%E5%8C%BA%E5%88%AB%E6%98%AF%E6%80%8E%E6%A0%B7%E7%9A%84%EF%BC%9F)
+
