@@ -1,1 +1,2 @@
 * [如果 redis 突然挂了 势必会同时对 mysql 造成很大压力，那么怎么避免呢](https://github.com/crisxuan/bestJavaer/wiki/%E5%A6%82%E6%9E%9C-redis-%E7%AA%81%E7%84%B6%E6%8C%82%E4%BA%86-%E5%8A%BF%E5%BF%85%E4%BC%9A%E5%90%8C%E6%97%B6%E5%AF%B9-mysql-%E9%80%A0%E6%88%90%E5%BE%88%E5%A4%A7%E5%8E%8B%E5%8A%9B%EF%BC%8C%E9%82%A3%E4%B9%88%E6%80%8E%E4%B9%88%E9%81%BF%E5%85%8D%E5%91%A2)
+* [聊一聊 Redis 的几种删除策略。](https://github.com/crisxuan/bestJavaer/wiki/%E8%81%8A%E4%B8%80%E8%81%8A-Redis-%E7%9A%84%E5%87%A0%E7%A7%8D%E5%88%A0%E9%99%A4%E7%AD%96%E7%95%A5%E3%80%82)
